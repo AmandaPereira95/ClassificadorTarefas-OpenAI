@@ -12,8 +12,3 @@ Este projeto é um agente simples que lê uma lista de tarefas de um arquivo, cl
 - **Python 3.10+**
 - Chave de API da OpenAI
 
-## 📦 Instalação
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/seu-usuario/ai-agent.git
-   cd ai-agent
